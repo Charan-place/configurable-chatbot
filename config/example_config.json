@@ -1,0 +1,38 @@
+{
+  "_comment": "Example BotConfig for a customer support bot on a SaaS product. Copy and adapt for your use case.",
+  "bot_id": "saas-support-bot-v1",
+  "name": "Acme Cloud Support Bot",
+  "domain": "customer-support",
+  "personality": "You are a professional and empathetic customer support agent for Acme Cloud, a B2B SaaS project management platform. You always greet users by name when provided, keep answers concise, and escalate to a human agent when a question is outside your knowledge base. You never speculate about pricing or make promises about product roadmaps.",
+  "capabilities": ["qa", "rag"],
+  "knowledge_sources": [
+    {
+      "type": "url",
+      "value": "https://docs.acmecloud.io/getting-started"
+    },
+    {
+      "type": "url",
+      "value": "https://docs.acmecloud.io/integrations"
+    },
+    {
+      "type": "url",
+      "value": "https://docs.acmecloud.io/billing-and-plans"
+    },
+    {
+      "type": "pdf",
+      "value": "./data/knowledge/acme_cloud_user_guide_v3.pdf"
+    },
+    {
+      "type": "pdf",
+      "value": "./data/knowledge/acme_cloud_api_reference.pdf"
+    },
+    {
+      "type": "text",
+      "value": "Acme Cloud offers three subscription tiers: Starter ($29/mo), Professional ($99/mo), and Enterprise (custom pricing). All plans include a 14-day free trial with no credit card required. Annual billing provides a 20% discount on all tiers. For billing issues, contact billing@acmecloud.io."
+    }
+  ],
+  "memory_type": "buffer",
+  "output_style": "formal",
+  "model": "gpt-3.5-turbo",
+  "temperature": 0.3
+}
